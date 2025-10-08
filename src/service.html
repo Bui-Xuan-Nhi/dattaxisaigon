@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxi Đi Tỉnh</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="https://kit.fontawesome.com/1dc1877525.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style/serivce.css">
+</head>
+<body>
+    <div id="body_overlay"></div>
+    <div class="container-fluid ds">
+        <div class="menu-small">
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="hide menu-mobile">
+                        <div class="close-wrapper">
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                        <div class="contact-phone-menu-small text-center">
+                            <a class="numberPhone-href"> <span>Hotline : </span><span
+                                    class="numberPhone-value"></span></a>
+                        </div>
+                        <ul>
+                            <li>
+                                <a href="../index.html">Trang chủ</a>
+                            </li>
+                            <li>
+                                <a href="../src/about.html">Về chúng tôi</a>
+                            </li>
+                            <li>
+                                <a href="../src/price.html">Bảng giá </a>
+                            </li>
+                            <li>
+                                <a href="../src/service.html"  class="active">Dịch vụ </a>
+                            </li>
+                            <li><a href="../src/contact.html">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid p-0">
+        <div class="top-bar">
+            <div class="container d-flex justify-content-between align-menu">
+                <div class="d-flex align-items-center">
+                    <ul class="nav">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link hotline-top numberPhone-href">
+                                <i class="fa fa-phone-square"></i> Hotline: <span class="numberPhone-value"></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="menu-header">
+            <div class="menu_sticky">
+                <div class="container bg_menu">
+                    <nav class="navbar navbar-expand-lg" id="navbar">
+                        <div class="navbar-header">
+                            <a class="navbar-brand" href="index.html">
+                                <img src="../images/logo.png" alt="">
+                            </a>
+                        </div>
+                        <div class="menu">
+                            <ul class="navbar-nav">
+                                <li><a href="../index.html">Trang Chủ</a></li>
+                                <li><a href="../src/about.html">Về Chúng Tôi</a></li>
+                                <li><a href="../src/price.html">Bảng Giá</a></li>
+                                <li><a href="../src/service.html" class="active">Dịch Vụ</a></li>
+                                <li><a href="../src/contact.html">Liên Hệ</a></li>
+                            </ul>
+                        </div>
+                        <div class="toggle_menu" id="menu-son">
+                            <i class="fa-solid fa-bars"></i>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid background-header-page">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="link-title text-center">
+                        <span><a href="../index.html">Trang chủ</a> <i class="fa-solid fa-caret-right"></i> <a href="../src/service.html">Dịch vụ</a></span>
+                        <h2>Dịch Vụ</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid best-service">
+        <div class="container">
+            <div class="header-best-service text-center">
+                <div class="title-best-service">
+                    <h4>dịch vụ taxi </h4>
+                </div>
+                <div class="subtitle-best-service">
+                    <h1>những dịch vụ tốt nhất chúng tôi cung cấp đến bạn </h1>
+                </div>
+            </div>
+            <div class="block-items-best">
+                <div class="items-best-service">
+                    <div class="img-best-service">
+                        <img src="../images/taxi-di-tinh.jpg" alt="">
+                        <div class="icon-best-service">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M192 0c-17.7 0-32 14.3-32 32V64c0 .1 0 .1 0 .2c-38.6 2.2-72.3 27.3-85.2 64.1L39.6 228.8C16.4 238.4 0 261.3 0 288V432v48c0 17.7 14.3 32 32 32H64c17.7 0 32-14.3 32-32V432H416v48c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32V432 288c0-26.7-16.4-49.6-39.6-59.2L437.2 128.3c-12.9-36.8-46.6-62-85.2-64.1c0-.1 0-.1 0-.2V32c0-17.7-14.3-32-32-32H192zM165.4 128H346.6c13.6 0 25.7 8.6 30.2 21.4L402.9 224H109.1l26.1-74.6c4.5-12.8 16.6-21.4 30.2-21.4zM96 288a32 32 0 1 1 0 64 32 32 0 1 1 0-64zm288 32a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z">
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="title-items">
+                        <h3>Taxi Đi Tỉnh</h3>
+                    </div>
+                    <div class="text-items">
+                        <p>Dịch vụ taxi đi tỉnh mang đến sự tiện lợi và an toàn cho khách hàng, với tài xế chuyên
+                            nghiệp, xe chất lượng cao, đảm bảo hành trình thoải mái và đúng giờ , chất lượng được đưa
+                            lên hàng đầu.</p>
+                    </div>
+                </div>
+                <div class="items-best-service">
+                    <div class="img-best-service">
+                        <img src="../images/taxi-san-bay.png" alt="">
+                        <div class="icon-best-service">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 576 512"
+                                height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M480 192H365.71L260.61 8.06A16.014 16.014 0 0 0 246.71 0h-65.5c-10.63 0-18.3 10.17-15.38 20.39L214.86 192H112l-43.2-57.6c-3.02-4.03-7.77-6.4-12.8-6.4H16.01C5.6 128-2.04 137.78.49 147.88L32 256 .49 364.12C-2.04 374.22 5.6 384 16.01 384H56c5.04 0 9.78-2.37 12.8-6.4L112 320h102.86l-49.03 171.6c-2.92 10.22 4.75 20.4 15.38 20.4h65.5c5.74 0 11.04-3.08 13.89-8.06L365.71 320H480c35.35 0 96-28.65 96-64s-60.65-64-96-64z">
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="title-items">
+                        <h3>Taxi Sân Bay</h3>
+                    </div>
+                    <div class="text-items">
+                        <p>Taxi sân bay cung cấp dịch vụ di chuyển tiện lợi, nhanh chóng và an toàn từ sân bay đến điểm
+                            đến của bạn, với tài xế chuyên nghiệp và giá cước phù hợp nhu cầu khách hàng.</p>
+                    </div>
+                </div>
+                <div class="items-best-service">
+                    <div class="img-best-service">
+                        <img src="../images/online-book-taxi.jpg" alt="">
+                        <div class="icon-best-service">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 640 512"
+                                height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M624 416H381.54c-.74 19.81-14.71 32-32.74 32H288c-18.69 0-33.02-17.47-32.77-32H16c-8.8 0-16 7.2-16 16v16c0 35.2 28.8 64 64 64h512c35.2 0 64-28.8 64-64v-16c0-8.8-7.2-16-16-16zM576 48c0-26.4-21.6-48-48-48H112C85.6 0 64 21.6 64 48v336h512V48zm-64 272H128V64h384v256z">
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="title-items">
+                        <h3>Đặt Xe Online</h3>
+                    </div>
+                    <div class="text-items">
+                        <p>Đặt xe online mang đến sự tiện lợi và tiết kiệm thời gian. Chỉ với vài thao tác qua ứng dụng
+                            hoặc website, bạn có thể chọn loại xe, lộ trình, thời gian đón, và thanh toán trực tuyến an
+                            toàn.</p>
+                    </div>
+                </div>
+                <div class="items-best-service">
+                    <div class="img-best-service">
+                        <img src="../images/taxi-4,7.jpg" alt="">
+                        <div class="icon-best-service">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M192 0c-17.7 0-32 14.3-32 32V64c0 .1 0 .1 0 .2c-38.6 2.2-72.3 27.3-85.2 64.1L39.6 228.8C16.4 238.4 0 261.3 0 288V432v48c0 17.7 14.3 32 32 32H64c17.7 0 32-14.3 32-32V432H416v48c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32V432 288c0-26.7-16.4-49.6-39.6-59.2L437.2 128.3c-12.9-36.8-46.6-62-85.2-64.1c0-.1 0-.1 0-.2V32c0-17.7-14.3-32-32-32H192zM165.4 128H346.6c13.6 0 25.7 8.6 30.2 21.4L402.9 224H109.1l26.1-74.6c4.5-12.8 16.6-21.4 30.2-21.4zM96 288a32 32 0 1 1 0 64 32 32 0 1 1 0-64zm288 32a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z">
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="title-items">
+                        <h3>Taxi 4,7 Chổ</h3>
+                    </div>
+                    <div class="text-items">
+                        <p>Taxi 4,7 chỗ đi tỉnh là lựa chọn lý tưởng cho chuyến du lịch hoặc công tác. Dịch vụ tiện lợi,
+                            an toàn với tài xế chuyên nghiệp, giúp bạn tận hưởng hành trình thoải mái.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="container">
+            <div class="title-service">
+                <div class="text-service">
+                    <b></b>
+                    <h4>TAXI ĐI TỈNH KHU VỰC MIỀN NAM</h4>
+                    <b></b>
+                </div>
+            </div>
+            <div class="block-list-location">
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Sân bay Tân Sơn Nhất</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Bình Dương</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Đồng Nai</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Tây Ninh</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Vũng Tàu</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Cần Thơ</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Bình Phước</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Trà Vinh</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Đồng Tháp</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Bến Tre </h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Đắk Lắk</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Đắk Nông</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Tiền Giang</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Hậu Giang</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Long An</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Bạc Liêu</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Cà Mau</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Lâm Đồng</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Kiên Giang</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+                <div class="items-location">
+                    <div class="box-img-location">
+                        <img src="../images/images-car-service.png" alt="">
+                    </div>
+                    <div class="title-location">
+                        <h3>Hồ Chí Minh - Nha Trang</h3>
+                    </div>
+                    <div class="text-location">
+                        <p><span style="color: #005CB5;  font-weight : bold">Taxi Đường Dài</span> luôn cung cấp dịch vụ
+                            an toàn , uy tín và đáng tin cậy . Liên hệ : <a
+                                class="numberPhone-href numberPhone-value"></a></p>
+                    </div>
+                    <div class="button-location">
+                        <a href="" class="numberPhone-href">Đặt xe ngay</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="copyright flt mt-1">
+        Thiết kế &amp; Phát Triển Bởi Taxi Đường Dài
+    </div>
+    <div class="header-placeholder"></div>
+    <script src="../js/main.js"></script>
+</body>
+</html>
